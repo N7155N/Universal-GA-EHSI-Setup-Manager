@@ -261,3 +261,4 @@ reports/local/
 *.zip
 *.7z
 *.exe
+.build-venv/
