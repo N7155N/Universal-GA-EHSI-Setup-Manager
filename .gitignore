@@ -221,3 +221,43 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Setup Manager private/local state (never commit credentials or provider data)
+.env.*
+!.env.example
+*.key
+credentials*.json
+secrets*.json
+config.local.json
+settings.local.json
+data/
+Data/
+databases/
+Databases/
+terrain/
+Terrain/
+cache/
+Cache/
+downloads/
+Downloads/
+runtime/
+Runtime/
+reports/local/
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite-journal
+*.gpkg
+*.hgt
+*.tif
+*.tiff
+*.h5
+*.hdf5
+*.grib
+*.grib2
+*.zip
+*.7z
+*.exe
